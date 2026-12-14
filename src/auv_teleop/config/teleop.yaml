@@ -1,0 +1,19 @@
+keyboard_teleop:
+  ros__parameters:
+    rate_hz: 20.0              # how often /thrusters/cmd is sent
+    power: 0.3                 # start at 30%; keys 1..9 change it
+    first_press_timeout: 0.7   # > your keyboard "repeat delay"
+    repeat_timeout: 0.15       # stop this long after the key is let go
+
+    num_thrusters: 6
+    # One row per thruster: [surge, sway, heave, yaw]
+    # Always write decimals (1.0, not 1) or ROS rejects the list.
+    # Change this to your real layout (task 4).
+    mixing_matrix: [
+      1.0, -1.0, 0.0, -1.0,    # T1 front-left  (horizontal, 45 deg)
+      1.0,  1.0, 0.0,  1.0,    # T2 front-right (horizontal, 45 deg)
+      1.0,  1.0, 0.0, -1.0,    # T3 rear-left   (horizontal, 45 deg)
+      1.0, -1.0, 0.0,  1.0,    # T4 rear-right  (horizontal, 45 deg)
+      0.0,  0.0, 1.0,  0.0,    # T5 vertical left
+      0.0,  0.0, 1.0,  0.0     # T6 vertical right
+    ]
