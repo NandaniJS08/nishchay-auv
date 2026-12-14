@@ -10,7 +10,7 @@ Software for **NISHCHAY**, the autonomous underwater vehicle (AUV) built by team
 | Patel Dev Amit | Team leader: hardware, overall integration |
 | Sai Patel | Hardware, electronics, simulation, ROS 2 code |
 | Shubham Jajadiya | Hardware, robot and thruster assembly |
-| Nandani Solgama | Vision (YOLO) and mission autonomy |
+| Nandani Solgama | Vision (YOLO) , ROS2 and mission autonomy |
 
 ---
 
